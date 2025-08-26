@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>นโยบายความเป็นส่วนตัว & ข้อกำหนดการใช้งาน | Chat Bot Policy</title>
+  <meta name="description" content="หน้าแสดงนโยบายความเป็นส่วนตัวและข้อกำหนดการใช้งานสำหรับ LINE Chat Bot" />
+  <meta name="robots" content="noindex,nofollow" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #121a2e;
+      --text: #e6e9f4;
+      --muted: #a9b1c7;
+      --accent: #4da3ff;
+      --ok: #39d98a;
+      --warn: #ffd166;
+      --danger: #ff6b6b;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans Thai", "Noto Sans", Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 1200px at 10% 10%, #101a33 0%, var(--bg) 50%) no-repeat fixed;
+      color: var(--text);
+    }
+    .container { max-width: 880px; margin: 40px auto; padding: 0 20px; }
+    header {
+      background: linear-gradient(180deg, rgba(77,163,255,0.12), rgba(77,163,255,0));
+      padding: 28px 22px; border: 1px solid rgba(173, 194, 236, 0.16);
+      border-radius: var(--radius);
+      backdrop-filter: blur(4px);
+    }
+    h1 { margin: 0 0 6px; font-size: 1.9rem; letter-spacing: 0.2px; }
+    .subtitle { margin: 0; color: var(--muted); }
+    .meta { margin-top: 10px; font-size: 0.95rem; color: var(--muted); }
+
+    nav {
+      position: sticky; top: 10px; z-index: 10; margin: 18px 0 22px; padding: 10px;
+      background: rgba(18,26,46,0.75); border: 1px solid rgba(173,194,236,0.14); border-radius: var(--radius);
+      display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    nav a { color: var(--accent); text-decoration: none; padding: 8px 12px; border-radius: 10px; border: 1px solid rgba(173,194,236,0.12); }
+    nav a:hover { background: rgba(77,163,255,0.08); }
+
+    section { background: var(--card); border: 1px solid rgba(173,194,236,0.12); border-radius: var(--radius); padding: 20px; margin-bottom: 16px; }
+    section h2 { margin-top: 0; font-size: 1.25rem; }
+    ul { margin-top: 8px; }
+    code { background: rgba(173,194,236,0.12); padding: 2px 6px; border-radius: 6px; }
+
+    .badge { display: inline-block; padding: 3px 8px; font-size: 0.8rem; border-radius: 999px; border: 1px solid rgba(173,194,236,0.18); color: var(--muted); }
+    .ok { color: var(--ok); border-color: rgba(57,217,138,0.3); }
+    .warn { color: var(--warn); border-color: rgba(255,209,102,0.3); }
+    .danger { color: var(--danger); border-color: rgba(255,107,107,0.3); }
+
+    footer { color: var(--muted); margin: 28px 0 60px; text-align: center; }
+    .lang { font-size: 0.95rem; color: var(--muted); }
+    details { margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header role="banner">
+      <h1>นโยบายความเป็นส่วนตัว & ข้อกำหนดการใช้งาน</h1>
+      <p class="subtitle">สำหรับ LINE Chat Bot ของคุณ (กรุณาแก้ชื่อบอตและข้อมูลติดต่อให้ตรงระบบจริง)</p>
+      <p class="meta">อัปเดตล่าสุด: <time datetime="2025-08-26">26 สิงหาคม 2025</time></p>
+    </header>
+
+    <nav aria-label="สารบัญ">
+      <a href="#intro">บทนำ</a>
+      <a href="#data-collect">ข้อมูลที่เก็บ</a>
+      <a href="#how-use">วิธีใช้ข้อมูล</a>
+      <a href="#legal">ฐานทางกฎหมาย</a>
+      <a href="#share">การเปิดเผยข้อมูล</a>
+      <a href="#retention">การเก็บรักษา</a>
+      <a href="#security">ความปลอดภัย</a>
+      <a href="#rights">สิทธิของผู้ใช้</a>
+      <a href="#children">ผู้เยาว์</a>
+      <a href="#changes">การเปลี่ยนแปลงนโยบาย</a>
+      <a href="#contact">ติดต่อเรา</a>
+      <a href="#terms">ข้อกำหนดการใช้งาน</a>
+    </nav>
+
+    <section id="intro">
+      <h2>บทนำ</h2>
+      <p>
+        เอกสารฉบับนี้อธิบายการเก็บ ใช้ เปิดเผย และคุ้มครองข้อมูลส่วนบุคคลที่เกิดจากการใช้งาน
+        LINE Chat Bot (ต่อไปนี้เรียกว่า “บอต”) ของเรา วัตถุประสงค์หลักของบอตคือแจ้งเตือนระดับน้ำ/น้ำท่วมให้ผู้ใช้ตามพื้นที่ที่ลงทะเบียน
+      </p>
+      <p>
+        เมื่อเริ่มแชทกับบอตหรือใช้คำสั่งต่าง ๆ ถือว่าคุณได้อ่าน เข้าใจ และยอมรับนโยบายนี้และข้อกำหนดการใช้งานด้านล่าง หากไม่เห็นด้วย โปรดหยุดใช้งานและติดต่อเรา
+      </p>
+    </section>
+
+    <section id="data-collect">
+      <h2>ข้อมูลที่เก็บ</h2>
+      <ul>
+        <li><strong>LINE User ID</strong> ของคุณ (ใช้ระบุตัวตนเพื่อส่งข้อความแจ้งเตือน) <span class="badge">จำเป็น</span></li>
+        <li><strong>ชื่อ</strong> ที่คุณแจ้งเมื่อ <code>register</code> (เพื่อใช้ระบุตัวผู้ใช้ในระบบ)</li>
+        <li><strong>พื้นที่/เขต</strong> ที่คุณลงทะเบียน (ใช้กำหนดแหล่งข้อมูลระดับน้ำที่เกี่ยวข้อง)</li>
+        <li><strong>ค่ากำหนดการแจ้งเตือน</strong> เช่น threshold <em>low/medium/high</em> (เพื่อปรับการแจ้งเตือนให้เหมาะสม)</li>
+        <li><strong>บันทึกข้อความเชิงเทคนิค</strong> บางอย่าง (เช่น เวลาที่แจ้งเตือนสำเร็จ/ล้มเหลว) เฉพาะเท่าที่จำเป็นต่อการแก้ไขปัญหา</li>
+        <li><strong>ไม่เก็บ</strong> เนื้อหาส่วนตัวที่ละเอียดอ่อนใด ๆ โดยไม่จำเป็น <span class="badge ok">ตามหลัก “เก็บเท่าที่จำเป็น”</span></li>
+      </ul>
+    </section>
+
+    <section id="how-use">
+      <h2>เรานำข้อมูลไปใช้อย่างไร</h2>
+      <ul>
+        <li>ส่ง <strong>การแจ้งเตือนระดับน้ำ</strong> และข้อมูลสถานะที่เกี่ยวข้องกับพื้นที่ของคุณ</li>
+        <li>ยืนยันตัวตนและ <strong>จัดการบัญชีผู้ใช้</strong> (เช่น คำสั่ง <code>register</code>)</li>
+        <li>ปรับแต่งประสบการณ์ เช่น <strong>threshold</strong> ต่อผู้ใช้</li>
+        <li>ปรับปรุงความเสถียรของระบบ วิเคราะห์ข้อผิดพลาด และป้องกันการใช้งานที่ผิดวัตถุประสงค์</li>
+      </ul>
+    </section>
+
+    <section id="legal">
+      <h2>ฐานทางกฎหมาย</h2>
+      <p>
+        เราประมวลผลข้อมูลบนฐาน <em>ความจำเป็นในการให้บริการ</em> (contractual necessity) และ/หรือ <em>ผลประโยชน์อันชอบธรรม</em>
+        ในการให้การแจ้งเตือนที่ผู้ใช้ร้องขอ และอาจขอ <strong>ความยินยอม</strong> เพิ่มเติมสำหรับฟังก์ชันที่ไม่จำเป็น (หากมี)
+      </p>
+    </section>
+
+    <section id="share">
+      <h2>การเปิดเผยข้อมูล</h2>
+      <ul>
+        <li><strong>ไม่ขาย</strong> ข้อมูลผู้ใช้ให้บุคคลที่สาม</li>
+        <li>อาจแบ่งปันกับผู้ประมวลผลข้อมูล/ผู้ให้บริการคลาวด์ <span class="badge warn">เท่าที่จำเป็น</span> เพื่อการโฮสต์และแจ้งเตือน</li>
+        <li>อาจเปิดเผยเพื่อปฏิบัติตามกฎหมาย คำสั่งศาล หรือเพื่อปกป้องสิทธิ ความปลอดภัยของผู้ใช้และสาธารณะ</li>
+      </ul>
+    </section>
+
+    <section id="retention">
+      <h2>การเก็บรักษาข้อมูล</h2>
+      <p>
+        เก็บข้อมูล <strong>เท่าที่จำเป็น</strong> ต่อวัตถุประสงค์ของบริการ และลบ/ทำให้ไม่สามารถระบุตัวตนเมื่อหมดความจำเป็น เช่น หากคุณยกเลิกการใช้งานหรือขอให้ลบข้อมูล
+      </p>
+    </section>
+
+    <section id="security">
+      <h2>ความปลอดภัยของข้อมูล</h2>
+      <ul>
+        <li>ใช้มาตรการด้านความปลอดภัยตามสมควร เช่น การจำกัดการเข้าถึง ไฟล์ลับใน <code>.env</code> และสำรองข้อมูล</li>
+        <li>อย่างไรก็ตาม <strong>ไม่มีระบบใดปลอดภัย 100%</strong> โปรดติดต่อเราทันทีหากสงสัยเหตุผิดปกติ</li>
+      </ul>
+    </section>
+
+    <section id="rights">
+      <h2>สิทธิของผู้ใช้</h2>
+      <ul>
+        <li>ขอเข้าถึง แก้ไข โอนย้าย หรือ <strong>ลบข้อมูล</strong> ของคุณ</li>
+        <li>เพิกถอนความยินยอม (หากใช้เป็นฐานทางกฎหมาย) โดยไม่กระทบต่อการประมวลผลก่อนหน้า</li>
+        <li>คัดค้านหรือขอจำกัดการประมวลผลตามกฎหมายที่เกี่ยวข้อง</li>
+      </ul>
+      <p>ส่งคำขอได้ที่อีเมลติดต่อด้านล่าง พร้อมหลักฐานยืนยันตัวตนที่เหมาะสม</p>
+    </section>
+
+    <section id="children">
+      <h2>ผู้เยาว์</h2>
+      <p>บอตนี้มุ่งให้บริการแก่บุคคลทั่วไป หากคุณอายุต่ำกว่าเกณฑ์บรรลุนิติภาวะ โปรดใช้งานภายใต้การดูแลของผู้ปกครอง</p>
+    </section>
+
+    <section id="changes">
+      <h2>การเปลี่ยนแปลงนโยบาย</h2>
+      <p>
+        อาจปรับปรุงนโยบายเป็นครั้งคราว โดยจะแก้ไขวันที่ “อัปเดตล่าสุด” ด้านบน และอาจแจ้งผ่านช่องทางที่เหมาะสม
+        การใช้งานอย่างต่อเนื่องถือว่ายอมรับการเปลี่ยนแปลงดังกล่าว
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>ติดต่อเรา</h2>
+      <p>
+        ชื่อผู้ควบคุมข้อมูล/ผู้พัฒนาบอต: <em>ใส่ชื่อทีม/องค์กรของคุณ</em><br/>
+        อีเมล: <a href="mailto:you@example.com">you@example.com</a><br/>
+        ช่องทางอื่น: <em>(เช่น เว็บไซต์/เพจ)</em>
+      </p>
+    </section>
+
+    <section id="terms">
+      <h2>ข้อกำหนดการใช้งาน (Terms of Service)</h2>
+      <ul>
+        <li>บอตนี้ให้บริการ “ตามสภาพที่เป็นอยู่” โดยอาจมีความล่าช้าหรือผิดพลาดจากแหล่งข้อมูลภายนอก</li>
+        <li>ผู้ใช้ตกลงจะใช้บอตอย่างสุจริต ไม่รบกวนระบบ ไม่พยายามเข้าถึงข้อมูลของผู้อื่น</li>
+        <li>เราอาจระงับหรือยุติการให้บริการแก่บัญชีที่ละเมิดเงื่อนไข</li>
+        <li>เราไม่รับผิดชอบความเสียหายทางอ้อม/ต่อเนื่องที่เกิดจากการใช้ข้อมูลแจ้งเตือน โปรดใช้วิจารณญาณและปฏิบัติตามคำแนะนำจากหน่วยงานทางการ</li>
+      </ul>
+      <details>
+        <summary class="lang">English (brief)</summary>
+        <p>
+          This page outlines the Privacy Policy and Terms of Service for our LINE Chat Bot. We collect only what is necessary
+          (LINE user ID, registered name/area, alert thresholds, minimal technical logs) to deliver water-level alerts. Data is retained
+          only as long as needed, shared solely with processors where necessary, and protected with reasonable safeguards. You may
+          request access, correction, or deletion via the contact email. Service is provided “as is” and should not replace official guidance.
+        </p>
+      </details>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Your Team / Organization • ใช้หน้าเอกสารนี้ได้ฟรี ปรับแก้ข้อความให้ตรงกับระบบจริงของคุณ</p>
+    </footer>
+  </div>
+  <script>
+    // ตั้งค่าปีอัตโนมัติ
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
